@@ -1,6 +1,5 @@
 import { ActivityCleanCron } from "./programs/activity/controller/activity-clean.cron.js";
 import { Client } from "discord.js";
-import { RescueForceClose } from "./programs/buddy-project/find-buddy/rescue-force-close.js";
 import { RoleResetCron } from "./programs/nitro-colors/roles-reset.js";
 
 export class LoadCron {
@@ -9,7 +8,6 @@ export class LoadCron {
   private constructor(private bot: Client) {
     LoadCron.initActivityCron();
     this.initNitroRolesCron();
-    this.initBuddyProjectCrons();
   }
 
   public static init(bot: Client) {
@@ -20,10 +18,6 @@ export class LoadCron {
 
   private static initActivityCron() {
     ActivityCleanCron.init();
-  }
-
-  private initBuddyProjectCrons() {
-    RescueForceClose.init(this.bot);
   }
 
   private initNitroRolesCron() {
