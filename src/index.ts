@@ -39,13 +39,9 @@ const bot = new Client({
 
     GatewayIntentBits.Guilds,
     GatewayIntentBits.GuildBans,
-    GatewayIntentBits.GuildMembers,
     GatewayIntentBits.GuildMessages,
     GatewayIntentBits.GuildMessageReactions,
-    GatewayIntentBits.GuildPresences,
     GatewayIntentBits.GuildVoiceStates,
-
-    GatewayIntentBits.MessageContent,
   ],
   partials: [Partials.Channel, Partials.Message, Partials.Reaction],
 });
