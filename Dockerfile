@@ -16,9 +16,7 @@ WORKDIR /usr/src/app
 COPY --from=deps /usr/src/app/node_modules ./node_modules
 COPY . .
 
-ARG YTF_GRAPHQL_SCHEMA_ENDPOINT
-
-RUN yarn prisma generate && yarn graphql-codegen && yarn run tsc
+RUN yarn prisma generate && yarn run tsc
 
 FROM base
 WORKDIR /usr/src/app
