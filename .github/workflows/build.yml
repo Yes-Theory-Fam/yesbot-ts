@@ -20,9 +20,7 @@ jobs:
       YTF_GRAPHQL_ENDPOINT: https://staging.yestheory.family/_yesbot-schema
     steps:
       - uses: actions/checkout@v3
-      - uses: ./.github/actions/yarn-action
-        name: 'Install and codegen'
-        with:
-          command: 'graphql-codegen'
+      - uses: ./.github/actions/install-yarn
+        name: 'Install'
       - name: 'Check types'
         run: yarn tsc --noEmit
