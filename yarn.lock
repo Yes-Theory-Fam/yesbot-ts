@@ -4534,10 +4534,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"countries-and-timezones@npm:3.8.0":
-  version: 3.8.0
-  resolution: "countries-and-timezones@npm:3.8.0"
-  checksum: 10c0/5252abe77d346b899390feef5b28aa77702663a7b99eb1d665e289a4b83d2208531cad7580bee61c2692634c270c26bdce4000fa42ad99f23fcdf9c60ef3739d
+"countries-and-timezones@npm:3.11.0":
+  version: 3.11.0
+  resolution: "countries-and-timezones@npm:3.11.0"
+  checksum: 10c0/353b9f4aeb259938f4521caa69c69c2e1e5551f7d0f81912db35ce99f75eb9e404bc04b0940e59a1cfe53d9680f9469ba08f4617b9bc1fd81bfc12c09bcc380f
   languageName: node
   linkType: hard
 
@@ -7623,7 +7623,7 @@ __metadata:
     "@types/node-cron": "npm:3.0.11"
     "@types/ws": "npm:8.18.2"
     "@yestheoryfam/prettier-config": "npm:1.0.0"
-    countries-and-timezones: "npm:3.8.0"
+    countries-and-timezones: "npm:3.11.0"
     country-code-emoji: "npm:2.3.0"
     date-fns: "npm:4.1.0"
     date-fns-tz: "npm:3.2.0"
