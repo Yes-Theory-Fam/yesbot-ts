@@ -60,7 +60,7 @@
     "prisma": "7.10.1",
     "tsx": "4.21.0",
     "typescript": "5.9.3",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   },
   "resolutions": {
     "@types/pg": "8.23.1"
