@@ -1,4 +1,4 @@
-FROM node:24.24.0-alpine AS base
+FROM node:26.15.0-alpine AS base
 RUN apk add --no-cache libc6-compat && \
     corepack enable
 
