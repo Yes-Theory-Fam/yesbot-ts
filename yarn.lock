@@ -7189,7 +7189,7 @@ __metadata:
     prisma: "npm:7.10.1"
     reflect-metadata: "npm:0.2.2"
     tsx: "npm:4.23.15"
-    type-fest: "npm:5.3.1"
+    type-fest: "npm:5.10.0"
     typescript: "npm:5.9.3"
     uuid: "npm:13.0.2"
     vitest: "npm:4.1.12"
@@ -7234,12 +7234,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"type-fest@npm:5.3.1":
-  version: 5.3.1
-  resolution: "type-fest@npm:5.3.1"
+"type-fest@npm:5.10.0":
+  version: 5.10.0
+  resolution: "type-fest@npm:5.10.0"
   dependencies:
     tagged-tag: "npm:^1.0.0"
-  checksum: 10c0/3282cf11f5e8708321c109b5a72967702cf4c3b928b4d77f5819600b23915dc6a6b8f16cde4182cfbad308973ed3eeea544825cafe9657634ac1f331dc940315
+  checksum: 10c0/313c5d0e37a3f1cc82e942f3228f897623c8b54a63a8a95532d0c2c21ab200793caa70bd8904a83fd713eb28d87ba32468b09b345ef6efa25cecb345b467226f
   languageName: node
   linkType: hard
 
