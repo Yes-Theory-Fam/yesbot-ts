@@ -2834,10 +2834,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node-cron@npm:3.0.11":
-  version: 3.0.11
-  resolution: "@types/node-cron@npm:3.0.11"
-  checksum: 10c0/21cd0255988da2935bc8bf010da8b31624911ec10ef5d9a96a59c57193f60b27c1749b2e27c2a292a697d00195da5b8848a707345bb276abc39c96287ee82005
+"@types/node-cron@npm:4.6.0":
+  version: 4.6.0
+  resolution: "@types/node-cron@npm:4.6.0"
+  dependencies:
+    node-cron: "npm:*"
+  checksum: 10c0/0921afc6121ebf3fa56c6ace203d6a4c771a94e20006b749a299da5f620066c5538819501b848f8f94479fa2ce47942b4126cbd50b471d132fea5b500864ce96
   languageName: node
   linkType: hard
 
@@ -5313,10 +5315,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-cron@npm:4.2.1":
-  version: 4.2.1
-  resolution: "node-cron@npm:4.2.1"
-  checksum: 10c0/804df01df230e96fd2f8ffcde004f4d5af953bccdf3ccf993dc450526dd65f553a2f2ad4bc0faf55c90c38cbc99c9ddbb88ee16cba3fc6bc74e606da6efb249e
+"node-cron@npm:*, node-cron@npm:4.6.0":
+  version: 4.6.0
+  resolution: "node-cron@npm:4.6.0"
+  checksum: 10c0/6523219aedd60441b43acb65670d98751a875185d88666d32ee62b044f15ffdd6a5d5422f0a060a324df918990f218fe9e400bf1db54d308a72642e396a1fbd2
   languageName: node
   linkType: hard
 
@@ -6462,7 +6464,7 @@ __metadata:
     "@sentry/node": "npm:11.28.0"
     "@types/glob": "npm:9.0.0"
     "@types/node": "npm:^24.10.1"
-    "@types/node-cron": "npm:3.0.11"
+    "@types/node-cron": "npm:4.6.0"
     "@types/ws": "npm:8.18.2"
     "@yestheoryfam/prettier-config": "npm:1.0.0"
     countries-and-timezones: "npm:3.11.0"
@@ -6474,7 +6476,7 @@ __metadata:
     fast-glob: "npm:3.3.3"
     graphql: "npm:16.15.0"
     graphql-request: "npm:7.4.0"
-    node-cron: "npm:4.2.1"
+    node-cron: "npm:4.6.0"
     path: "npm:0.12.7"
     prettier: "npm:3.7.4"
     prisma: "npm:7.10.1"
