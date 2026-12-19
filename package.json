@@ -51,7 +51,7 @@
     "@graphql-codegen/typescript-graphql-request": "8.0.2",
     "@parcel/watcher": "2.6.0",
     "@types/glob": "9.0.0",
-    "@types/node": "^24.10.1",
+    "@types/node": "^26.0.0",
     "@types/node-cron": "4.6.0",
     "@types/ws": "8.18.2",
     "@yestheoryfam/prettier-config": "1.0.0",
