@@ -6484,7 +6484,7 @@ __metadata:
     tsx: "npm:4.23.16"
     type-fest: "npm:5.10.0"
     typescript: "npm:5.9.3"
-    uuid: "npm:13.0.2"
+    uuid: "npm:14.0.3"
     vitest: "npm:4.1.12"
     vitest-mock-extended: "npm:3.1.1"
     winston: "npm:3.19.0"
@@ -6662,12 +6662,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uuid@npm:13.0.2":
-  version: 13.0.2
-  resolution: "uuid@npm:13.0.2"
+"uuid@npm:14.0.3":
+  version: 14.0.3
+  resolution: "uuid@npm:14.0.3"
   bin:
     uuid: dist-node/bin/uuid
-  checksum: 10c0/32c7ee84fa7c7966cc09b3a1514a752a8e2f609f15c00033fbaedc0255d577d1877b839f11ee537f37e587bbc620bbb98c3b3a1482931b8ed47d79497cd7a7cd
+  checksum: 10c0/e56e610ae3bd1ca099244e01ee5eff502675ede4601d971b80fff993ad97236c80197340113f759e6ead501ee6a8d52648f6deef1332ce9f192c4720f4891f62
   languageName: node
   linkType: hard
 
