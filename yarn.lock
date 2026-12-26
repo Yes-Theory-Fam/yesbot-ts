@@ -5311,10 +5311,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-cron@npm:*, node-cron@npm:4.6.0":
+"node-cron@npm:*":
   version: 4.6.0
   resolution: "node-cron@npm:4.6.0"
   checksum: 10c0/6523219aedd60441b43acb65670d98751a875185d88666d32ee62b044f15ffdd6a5d5422f0a060a324df918990f218fe9e400bf1db54d308a72642e396a1fbd2
+  languageName: node
+  linkType: hard
+
+"node-cron@npm:4.6.2":
+  version: 4.6.2
+  resolution: "node-cron@npm:4.6.2"
+  checksum: 10c0/973cd7a235809c8a88a4e22be3c8e27c3e63551428639849b3054b878b2d56f4598ec0c1e4aa928ba5d9879cf7349287b32a2d0fb2e37af78b05dca9ec736976
   languageName: node
   linkType: hard
 
@@ -6472,7 +6479,7 @@ __metadata:
     fast-glob: "npm:3.3.3"
     graphql: "npm:17.1.0"
     graphql-request: "npm:7.4.0"
-    node-cron: "npm:4.6.0"
+    node-cron: "npm:4.6.2"
     path: "npm:0.12.7"
     prettier: "npm:3.7.4"
     prisma: "npm:7.10.1"
