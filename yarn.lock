@@ -4685,10 +4685,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql@npm:17.1.0":
-  version: 17.1.0
-  resolution: "graphql@npm:17.1.0"
-  checksum: 10c0/7bebb1c13c352577c14e10accd38ce51c642bf8e7bfb474c49790c893636f8abf7d61802c47f3ce413703b0a669220c142de9aed67b3e961da3c00d005c9cfd3
+"graphql@npm:17.2.0":
+  version: 17.2.0
+  resolution: "graphql@npm:17.2.0"
+  checksum: 10c0/150044d81719279a1b8272baf7b3edc4183e91d1220968e93a6f7576b4aad07f1d66e28574e6e89d95a2e2efc479a3691e995ce0d36cba734a300571273f0588
   languageName: node
   linkType: hard
 
@@ -6572,7 +6572,7 @@ __metadata:
     discord.js: "npm:14.25.1"
     env-cmd: "npm:11.0.0"
     fast-glob: "npm:3.3.3"
-    graphql: "npm:17.1.0"
+    graphql: "npm:17.2.0"
     graphql-request: "npm:7.4.0"
     node-cron: "npm:4.6.2"
     path: "npm:0.12.7"
